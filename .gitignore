@@ -1,0 +1,30 @@
+# Arduino build artifacts
+*.elf
+*.bin
+*.hex
+*.map
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Secrets (NEVER commit these!)
+secrets.h
+credentials.h
+config_private.h
+
+# Compiled libraries
+*.a
+*.o
