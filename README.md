@@ -1,6 +1,6 @@
 # 🚀 ESP32 Master Guide — By Shrutesh
 
-> A **bro-approved**, no-cap, beginner-to-pro repository for learning ESP32 from scratch.  
+>  learning ESP32 from scratch.  
 > Built with Arduino IDE / PlatformIO. Zero fluff. Just real code that works.
 
 ---
